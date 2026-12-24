@@ -1,0 +1,6 @@
+name = "haider-mcp-server"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Free plan: no paid features are used here.
+# Secrets are never stored in this file.
