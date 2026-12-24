@@ -1,5 +1,5 @@
 // Haider MCP server (Cloudflare Worker). Health check only for now.
-// No platform tokens are read or stored here. Secrets are added later, by Haider, in Cloudflare.
+// No platform tokens are read or stored here. Secrets are added later, by the account owner, in Cloudflare.
 
 export default {
   async fetch(request) {
