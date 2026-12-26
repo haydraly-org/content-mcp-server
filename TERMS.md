@@ -2,7 +2,7 @@
 
 Last updated: 26 December 2026
 
-These terms apply to the content publishing service (the "Service") operated by WhiteMoon Digital Marketing Solutions. The Service helps an account owner plan, draft and publish posts to the social platforms that owner connects. Each person who uses the Service connects their own accounts and agrees to these terms.
+These terms apply to the content publishing service (the "Service") operated by HAIDER Digital Marketing Solutions. The Service helps an account owner plan, draft and publish posts to the social platforms that owner connects. Each person who uses the Service connects their own accounts and agrees to these terms.
 
 ## 1. Acceptance
 
