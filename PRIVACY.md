@@ -1,12 +1,12 @@
 # Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 26 December 2026
 
 This policy describes how the career content service (the "Service") handles information. The Service helps one account owner plan, draft and publish posts on the social platforms they connect. Each person who uses the Service connects their own accounts, and this policy applies to each of them.
 
 ## 1. Who we are
 
-The Service is operated by the account owner named in the connected accounts. Contact: the email address shown in the developer app's settings.
+The Service is operated by HAIDER Digital Marketing Solutions. Contact: the email address shown in the developer app's settings.
 
 ## 2. What information we use
 
