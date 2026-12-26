@@ -1,0 +1,32 @@
+{
+  "name": "haider-digital-marketing-solutions",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "observability": { "enabled": true },
+  "triggers": { "crons": ["*/10 * * * *"] },
+  // Create these once, then paste the ids here:
+  //   wrangler d1 create haider-dms
+  //   wrangler kv namespace create OAUTH_KV
+  //   wrangler r2 bucket create haider-dms-media
+  "d1_databases": [{ "binding": "DB", "database_name": "haider-dms", "database_id": "REPLACE_WITH_D1_ID" }],
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "REPLACE_WITH_KV_ID" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "haider-dms-media" }],
+  // Public settings only. Secrets are NEVER written in this file (see README).
+  "vars": {
+    "PUBLIC_URL": "https://haider-digital-marketing-solutions.haydraly1.workers.dev",
+    "BRAND": "HAIDER Digital Marketing Solutions",
+    "DRY_RUN": "true",
+    "DEFAULT_POST_HOUR_PKT": "11",
+    "LINKEDIN_VERSION": "202611",
+    "GRAPH_VERSION": "v27.0",
+    "PRIVACY_URL": "https://haydraly-org.github.io/content-mcp-server/PRIVACY.html",
+    "TERMS_URL": "https://haydraly-org.github.io/content-mcp-server/TERMS.html",
+    "LINKEDIN_CLIENT_ID": "7754oj9duhaq97",
+    "META_APP_ID": "1974589360647518",
+    "META_CONFIG_ID": "",
+    "THREADS_APP_ID": "936458966155145",
+    "TIKTOK_CLIENT_KEY": "awqjigritdia1emq",
+    "TIKTOK_VERIFY_CODE": ""
+  }
+}

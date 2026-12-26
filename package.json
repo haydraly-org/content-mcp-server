@@ -1,0 +1,15 @@
+{
+  "name": "haider-digital-marketing-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local-protocol https",
+    "db:local": "wrangler d1 execute haider-dms --local --file=schema.sql",
+    "db:remote": "wrangler d1 execute haider-dms --remote --file=schema.sql",
+    "test": "node test/e2e.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": { "@cloudflare/workers-oauth-provider": "1.5.0" },
+  "devDependencies": { "wrangler": "4.177.0" }
+}
